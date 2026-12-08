@@ -20,3 +20,11 @@ Fonctionnalité: Gestion des étudiants depuis l'interface web
     Soit je suis sur la page d'accueil
     Quand j'ajoute depuis l'interface l'étudiant "" avec l'email "anonyme@univ.ma"
     Alors le message affiché est "Le nom est obligatoire"
+
+    
+  Scénario: Un étudiant ajouté reste affiché après rechargement de la page
+    Soit je suis sur la page d'accueil
+    Quand j'ajoute depuis l'interface l'étudiant "Sara Alaoui" avec l'email "sara@univ.ma"
+    Alors l'étudiant "Sara Alaoui" apparaît dans la liste affichée
+    Quand je recharge la page
+    Alors l'étudiant "Sara Alaoui" apparaît dans la liste affichée
