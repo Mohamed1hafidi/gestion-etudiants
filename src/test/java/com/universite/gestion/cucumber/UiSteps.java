@@ -87,8 +87,9 @@ public class UiSteps {
     }
 
     private WebDriverWait attendre() {
-        return new WebDriverWait(driver, Duration.ofSeconds(5))
-                .ignoring(StaleElementReferenceException.class);
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(5));
+        wait.ignoring(StaleElementReferenceException.class);
+        return wait;
     }
 
     private String baseUrl() {
