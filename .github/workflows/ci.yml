@@ -135,4 +135,3 @@ jobs:
         with:
           name: rapport-smoke
           path: target/cucumber-report
-          
